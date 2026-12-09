@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 448,
-    "timeDay": 406,
-    "timeWeek": 436,
-    "timeMonth": 408,
-    "timeYear": 417,
+    "timeDay": 290,
+    "timeWeek": 384,
+    "timeMonth": 409,
+    "timeYear": 416,
     "dailyMinutesDown": {
       "2026-01-18": 27,
       "2026-02-22": 32
@@ -27,15 +27,15 @@
     "slug": "otaku-fanshare",
     "status": "up",
     "uptime": "98.55%",
-    "uptimeDay": "62.21%",
-    "uptimeWeek": "86.26%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "86.60%",
     "uptimeMonth": "74.83%",
     "uptimeYear": "93.45%",
-    "time": 476,
-    "timeDay": 261,
-    "timeWeek": 378,
-    "timeMonth": 402,
-    "timeYear": 417,
+    "time": 475,
+    "timeDay": 199,
+    "timeWeek": 369,
+    "timeMonth": 401,
+    "timeYear": 415,
     "dailyMinutesDown": {
       "2026-08-16": 34,
       "2026-08-17": 95,
@@ -126,7 +126,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 569,
+      "2026-12-09": 548,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -489,8 +490,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -499,18 +499,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/wibu-api.eu.org.ico",
     "slug": "wibu-api",
     "status": "down",
-    "uptime": "49.93%",
+    "uptime": "49.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 339,
-    "timeDay": 163,
-    "timeWeek": 109,
-    "timeMonth": 151,
+    "time": 338,
+    "timeDay": 158,
+    "timeWeek": 123,
+    "timeMonth": 145,
     "timeYear": 273,
     "dailyMinutesDown": {
-      "2026-12-08": 569,
+      "2026-12-09": 548,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -873,8 +874,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -883,18 +883,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.wibu-api.eu.org.ico",
     "slug": "wibu-api-v1",
     "status": "down",
-    "uptime": "11.46%",
+    "uptime": "11.45%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 286,
-    "timeDay": 31,
-    "timeWeek": 39,
-    "timeMonth": 49,
-    "timeYear": 233,
+    "timeDay": 37,
+    "timeWeek": 38,
+    "timeMonth": 48,
+    "timeYear": 232,
     "dailyMinutesDown": {
-      "2026-12-08": 569,
+      "2026-12-09": 548,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -1257,8 +1258,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   }
 ]

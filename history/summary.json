@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 449,
-    "timeDay": 362,
-    "timeWeek": 435,
-    "timeMonth": 403,
+    "timeDay": 243,
+    "timeWeek": 411,
+    "timeMonth": 389,
     "timeYear": 418,
     "dailyMinutesDown": {
       "2026-01-18": 27,
@@ -28,13 +28,13 @@
     "status": "up",
     "uptime": "98.56%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "94.60%",
-    "uptimeMonth": "80.18%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "81.62%",
     "uptimeYear": "93.45%",
     "time": 475,
-    "timeDay": 321,
-    "timeWeek": 371,
-    "timeMonth": 405,
+    "timeDay": 344,
+    "timeWeek": 415,
+    "timeMonth": 404,
     "timeYear": 414,
     "dailyMinutesDown": {
       "2026-08-16": 34,
@@ -126,7 +126,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-14": 720,
+      "2026-12-15": 1078,
+      "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -489,8 +490,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440,
-      "2025-12-15": 1440
+      "2025-12-16": 1440
     }
   },
   {
@@ -499,18 +499,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/wibu-api.eu.org.ico",
     "slug": "wibu-api",
     "status": "down",
-    "uptime": "49.74%",
+    "uptime": "49.71%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 338,
-    "timeDay": 204,
-    "timeWeek": 189,
-    "timeMonth": 145,
+    "time": 337,
+    "timeDay": 248,
+    "timeWeek": 201,
+    "timeMonth": 143,
     "timeYear": 272,
     "dailyMinutesDown": {
-      "2026-12-14": 721,
+      "2026-12-15": 1078,
+      "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -873,8 +874,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440,
-      "2025-12-15": 1440
+      "2025-12-16": 1440
     }
   },
   {
@@ -883,18 +883,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.wibu-api.eu.org.ico",
     "slug": "wibu-api-v1",
     "status": "down",
-    "uptime": "11.38%",
+    "uptime": "11.36%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 285,
-    "timeDay": 48,
-    "timeWeek": 47,
-    "timeMonth": 46,
+    "timeDay": 377,
+    "timeWeek": 96,
+    "timeMonth": 57,
     "timeYear": 229,
     "dailyMinutesDown": {
-      "2026-12-14": 721,
+      "2026-12-15": 1078,
+      "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -1257,8 +1258,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440,
-      "2025-12-15": 1440
+      "2025-12-16": 1440
     }
   }
 ]

@@ -25,19 +25,19 @@
     "url": "https://www.otakufanshare.eu.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.otakufanshare.eu.org.ico",
     "slug": "otaku-fanshare",
-    "status": "up",
-    "uptime": "98.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "88.90%",
+    "status": "down",
+    "uptime": "98.53%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "88.89%",
     "uptimeMonth": "85.62%",
-    "uptimeYear": "93.27%",
+    "uptimeYear": "93.28%",
     "time": 473,
-    "timeDay": 324,
-    "timeWeek": 346,
-    "timeMonth": 380,
+    "timeDay": 445,
+    "timeWeek": 362,
+    "timeMonth": 384,
     "timeYear": 407,
     "dailyMinutesDown": {
-      "2026-08-18": 227,
+      "2026-08-18": 186,
       "2026-08-19": 99,
       "2026-08-20": 56,
       "2026-08-21": 336,
@@ -108,7 +108,8 @@
       "2026-12-20": 255,
       "2026-12-21": 30,
       "2026-12-22": 643,
-      "2026-12-23": 190
+      "2026-12-23": 190,
+      "2026-12-24": 1
     }
   },
   {
@@ -128,7 +129,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 277,
+      "2026-12-24": 405,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -512,7 +513,7 @@
     "timeMonth": 153,
     "timeYear": 254,
     "dailyMinutesDown": {
-      "2026-12-24": 277,
+      "2026-12-24": 405,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -896,7 +897,7 @@
     "timeMonth": 58,
     "timeYear": 196,
     "dailyMinutesDown": {
-      "2026-12-24": 277,
+      "2026-12-24": 405,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,

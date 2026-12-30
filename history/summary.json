@@ -25,16 +25,16 @@
     "url": "https://www.otakufanshare.eu.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.otakufanshare.eu.org.ico",
     "slug": "otaku-fanshare",
-    "status": "down",
-    "uptime": "98.41%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "66.45%",
-    "uptimeMonth": "84.91%",
-    "uptimeYear": "92.70%",
+    "status": "up",
+    "uptime": "98.37%",
+    "uptimeDay": "47.31%",
+    "uptimeWeek": "58.93%",
+    "uptimeMonth": "84.83%",
+    "uptimeYear": "92.56%",
     "time": 468,
-    "timeDay": 222,
-    "timeWeek": 333,
-    "timeMonth": 365,
+    "timeDay": 276,
+    "timeWeek": 336,
+    "timeMonth": 364,
     "timeYear": 404,
     "dailyMinutesDown": {
       "2026-08-21": 336,
@@ -111,7 +111,7 @@
       "2026-12-26": 899,
       "2026-12-27": 806,
       "2026-12-28": 405,
-      "2026-12-30": 1
+      "2026-12-30": 759
     }
   },
   {
@@ -131,7 +131,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 621,
+      "2026-12-30": 1380,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -504,7 +504,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/wibu-api.eu.org.ico",
     "slug": "wibu-api",
     "status": "down",
-    "uptime": "49.26%",
+    "uptime": "49.25%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -515,7 +515,7 @@
     "timeMonth": 164,
     "timeYear": 253,
     "dailyMinutesDown": {
-      "2026-12-30": 622,
+      "2026-12-30": 1380,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -899,7 +899,7 @@
     "timeMonth": 60,
     "timeYear": 193,
     "dailyMinutesDown": {
-      "2026-12-30": 622,
+      "2026-12-30": 1380,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
